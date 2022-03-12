@@ -1,4 +1,8 @@
-# Contributor Guidelines
+## Before we start...
+
+Hello and welcome to all the contributors ✌️ First of all, thank you very much for your help. I'm happy to have you onboard.
+
+Below you can find some contribution guidelines related to the code style (yet to come), GitHub issues and PRs (yet to come) and etc. These are needed to keep the code base and the repo itself clean. structured and of the same style.
 
 ## Issues
 
