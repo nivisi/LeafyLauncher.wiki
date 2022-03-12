@@ -22,7 +22,7 @@ Everything needed to resolve the issue (the description, the screenshots/videos,
 
 ### Labels
 
-As said above under the title section, use labels to categorize a feature.
+As said above under the [title section](https://github.com/nivisi/LeafyLauncher/wiki/Contribution-Guidelines#title), use labels to categorize an issue.
 
 ### Example
 
