@@ -8,7 +8,7 @@ Below you can find some contribution guidelines related to the code style (yet t
 
 Issues are tickets in the world of Jira. With issues we request a feature, report a bug or keep some other work related to Leafy to do. There are a couple of simple rules to know before open an issue.
 
-_To be finished_
+Consider using one of the existing issue templates.
 
 ### Title
 
