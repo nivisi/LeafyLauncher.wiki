@@ -24,12 +24,44 @@ Everything needed to resolve the issue (the description, the screenshots/videos,
 
 ### Labels
 
-As said above under the [title section](https://github.com/nivisi/LeafyLauncher/wiki/Contribution-Guidelines#title), use labels to categorize an issue.
+As said above under the [title section](https://github.com/nivisi/LeafyLauncher/wiki/Contribution-Guidelines#title), use labels to categorize an issue. The most frequently used labels are the `feature` and the `bug` ones.
 
-### Example
+### Example, please!
 
 [#198](https://github.com/nivisi/LeafyLauncher/issues/198) is a good example. It's marked with the `feature` label, has a `Home:` prefix in the title and the title itself is short and clear. There is no need to open the issue to get it's context or it's idea.
 
 ## Pull Requests
 
-_Yet to come_
+A pull request only exists if it resolves an issue. By the idea, there should not be a PR w/o a related issue.
+
+### Title
+
+The title of a PR must be equal to the title of the issue that it resolves.
+
+### Description
+
+The description must start with `Resolves #n` where `n` — is the number of the issue that it resolves.
+
+### Labels
+
+At the moment we don't use labels on PRs.
+
+### Branch
+
+Create a branch for every issue to resolve (e.g. for each PR). Branch names must follow a couple of rules:
+- Must start with `feature/` or `bug/` if the issue is labeled with the `feature` or the `bug` label;
+- Must be created accordingly to the issue name. Example: for an issue titled `Home: Something to resolve` create a branch with the name `home-something-to-resolve`.
+
+You can use [this great service](https://branch-name-generator.sbyte.dev) by [SByteDev](https://github.com/SByteDev) to generate the branch name. Just paste the title to the field and it will generate it for ya.
+
+### Target branch
+
+Always target the `develop` branch.
+
+### Example, please!
+
+The PR [#191](https://github.com/nivisi/LeafyLauncher/pull/191) is a good example. It's branch contains the `Resolve` statement, the title and the branch name is correct.
+
+### PR Validation
+
+We have [a GitHub action to validate opened PRs](https://github.com/nivisi/LeafyLauncher/blob/develop/.github/workflows/pr_validator.yml). If a PR doesn't follow the described rules, the PR validation will fail. A PR with failed validation will most likely be rejected or at least there will be a request to apply the needed changes.
