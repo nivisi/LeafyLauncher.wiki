@@ -8,6 +8,8 @@ Below you can find some contribution guidelines related to the code style (yet t
 
 Issues are tickets in the world of Jira. With issues we request a feature, report a bug or keep some other work related to Leafy to do. There are a couple of simple rules to know before open an issue.
 
+_To be finished_
+
 ### Title
 
 The title must contain generic description of a feature to understand what's this is at a glance. Should be as small as possible.
@@ -28,7 +30,6 @@ As said above under the [title section](https://github.com/nivisi/LeafyLauncher/
 
 [#198](https://github.com/nivisi/LeafyLauncher/issues/198) is a good example. It's marked with the `feature` label, has a `Home:` prefix in the title and the title itself is short and clear. There is no need to open the issue to get it's context or it's idea.
 
-
 ## Pull Requests
 
-Yet to come
+_Yet to come_
