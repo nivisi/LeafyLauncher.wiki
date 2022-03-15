@@ -28,7 +28,7 @@ As said above under the [title section](https://github.com/nivisi/LeafyLauncher/
 
 ### Example, please!
 
-[#198](https://github.com/nivisi/LeafyLauncher/issues/198) is a good example. It's marked with the `feature` label, has a `Home:` prefix in the title and the title itself is short and clear. There is no need to open the issue to get it's context or it's idea.
+[#198](https://github.com/nivisi/LeafyLauncher/issues/198) is a good example. It's marked with the `feature` label, has a `Home:` prefix in the title and the title itself is short and clear. There is no need to open the issue to get its context or its idea.
 
 ## Pull Requests
 
@@ -60,8 +60,8 @@ Always target the `develop` branch.
 
 ### Example, please!
 
-The PR [#191](https://github.com/nivisi/LeafyLauncher/pull/191) is a good example. It's branch contains the `Resolve` statement, the title and the branch name is correct.
+The PR [#191](https://github.com/nivisi/LeafyLauncher/pull/191) is a good example. Its branch contains the `feature` prefix and is the same as the issue name, the description has the `Resolve` statement and the PR's title is correct.
 
 ### PR Validation
 
-We have [a GitHub action to validate opened PRs](https://github.com/nivisi/LeafyLauncher/blob/develop/.github/workflows/pr_validator.yml). If a PR doesn't follow the described rules, the PR validation will fail. A PR with failed validation will most likely be rejected or at least there will be a request to apply the needed changes.
+We have [a GitHub action to validate PRs](https://github.com/nivisi/LeafyLauncher/blob/develop/.github/workflows/pr_validator.yml). If a PR doesn't follow the described rules, the PR validation will fail. A PR with failed validation will most likely be rejected or at least there will be a request to apply the needed changes.
