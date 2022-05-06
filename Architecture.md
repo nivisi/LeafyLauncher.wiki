@@ -53,30 +53,27 @@ So a page is usually something like this:
 ```dart
 return XProvider<MyController>(
   create: (_) => injector(),
-  child: Builder(
-    // To access MyController from the listener.
-    builder: (context) {
-      return const Scaffold(
-        body: SafeArea(
-        child: MyControllerListener(
-          listenable: context.myController,
-          child: MyBody(),
-        );
-      },
-    },
+  child: const Scaffold(
+    body: SafeArea(
+      child: MyControllerListener(
+        child: MyBody(),
+      ),
+    ),
   ),
 );
 ```
 
 Reasons:
 - The page configuration is easily found in one file;
-- Imagine the tree from the example below will be put above instead of just creating `MyBody`. That would create a terrible waterfall widget.
+- Imagine that `MyBody` in the example above will be replaced by the tree from the example below. That would create a terrible waterfall widget.
 
 #### Bodies
 
 `Body` widgets contain all the UI of the page.
 
-❗️ One important requirement is to decompose widgets making them as small as possible. So instead of:
+❗️ One important requirement is to decompose widgets making them as small as possible. 
+
+So instead of:
 ```dart
 build:
 
