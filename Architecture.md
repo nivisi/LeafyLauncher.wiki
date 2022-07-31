@@ -7,15 +7,22 @@
 | State Management     | [controllable](https://github.com/nivisi/controllable) |
 | Dependency Injection | [get_it](https://pub.dev/packages/get_it) + [injectable](https://pub.dev/packages/injectable) |
 | Navigation           | [auto_route](https://pub.dev/packages/auto_route) |
-| Localization         | _TBD_ |
+| Localization         | [i18n_extension](https://pub.dev/packages/i18n_extension) |
 
 # Architecture 
 
-The app is divided in three modules:
+The code base is divided in several modules:
 
-- Data — contains all the models used in the app;
-- Domain — contains services interfaces, their implementations and use cases;
-- Presentation — the UI, the platform specific implementations of services, all the controllers, localization etc.
+
+- `leafy_data` — all the data related stuff;
+- `leafy_domain` — domain related things: use cases, services interfaces etc;
+- `leafy_launcher` — launcher itself: the controllers, the app UI etc;
+- `leafy_localization` — all the translations and localizations;
+- `leafy_resources` — application colours, paddings, text styles etc.;
+- `leafy_ui_kit` — reusable widgets.
+
+_// TODO: Add links to the folders when the update is shipped_
+_// TODO: Put the detailed description about the packages to the corresponding readmes._
 
 ## Data
 
@@ -25,7 +32,7 @@ The app is divided in three modules:
 
 ### Services
 
-## Presentation
+## Launcher (Presentation)
 
 ### Features
 
