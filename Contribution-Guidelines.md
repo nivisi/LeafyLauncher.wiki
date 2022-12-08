@@ -1,3 +1,5 @@
+
+
 ## Before we start...
 
 Hello and welcome to all the contributors ✌️ First of all, thank you very much for your help. I'm happy to have you onboard.
@@ -65,3 +67,7 @@ The PR [#191](https://github.com/nivisi/LeafyLauncher/pull/191) is a good exampl
 ### PR Validation
 
 We have [a GitHub action to validate PRs](https://github.com/nivisi/LeafyLauncher/blob/develop/.github/workflows/pr_validator.yml). If a PR doesn't follow the described rules, the PR validation will fail. A PR with failed validation will most likely be rejected or at least there will be a request to apply the needed changes.
+
+### Requesting to not merge a PR
+
+If you want to mark a PR as «unmergeable», add the ![](https://img.shields.io/badge/pr:%20DO%20NOT%20MERGE-red?style=flat) label to the PR.
